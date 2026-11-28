@@ -30,7 +30,12 @@ if message:
 
     try:
          
-        if message.strip().lower() == "list":
+        if message.strip().lower().rstrip(".?!") in (
+            "list",
+            "list applications",
+            "list all applications",
+            "show all applications",
+        ):
             reply = asyncio.run(get_application_list())
 
         elif (
