@@ -1,0 +1,10 @@
+kind: mcp
+name: HelloAgent-IBM-Bob
+description: Portable MCP server for fictional enterprise software inventory and approved
+  application lookup, hosted on IBM Code Engine.
+connections: []
+transport: streamable_http
+url: https://YOUR-MCP-SERVER.example.com/mcp
+tools:
+- '*'
+spec_version: v1
