@@ -1,0 +1,12 @@
+.venv/
+.git/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.zip
+*.xml
+baseline_results*.txt
+.env
+.env.*
+*.db
+test_*.py
